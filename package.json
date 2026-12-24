@@ -1,9 +1,0 @@
-{
-  "name": "pulse-rally-live",
-  "private": true,
-  "version": "1.0.0",
-  "scripts": {
-    "build": "echo 'Frontend and Worker are already bundled.'",
-    "deploy": "wrangler deploy"
-  }
-}
